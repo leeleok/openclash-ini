@@ -44,6 +44,7 @@ payload:
   - DOMAIN-SUFFIX,android.clients.google.com
   - DOMAIN-SUFFIX,checkin.gstatic.com
   - DOMAIN-SUFFIX,connectivitycheck.gstatic.com
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 
   # Google 静态资源
   - DOMAIN-SUFFIX,gstatic.com

@@ -21,23 +21,27 @@ payload:
   - DOMAIN-SUFFIX,1drv.ms
 
   # SkyDrive 兼容
+  - DOMAIN-SUFFIX,skydrive.com
   - DOMAIN-SUFFIX,skydrive.wns.windows.com
 
-  # OneDrive 客户端
+  # OneDrive 客户端与必需域
+  - DOMAIN-SUFFIX,sfx.ms
   - DOMAIN-SUFFIX,oneclient.sfx.ms
-  
+  - DOMAIN-SUFFIX,mesh.com
+  - DOMAIN,spoprod-a.akamaihd.net
+
   # OneDrive 存储
   - DOMAIN-SUFFIX,livefilestore.com
   - DOMAIN-SUFFIX,storage.live.com
   - DOMAIN-SUFFIX,storage.msn.com
   - DOMAIN-SUFFIX,photos.live.com
-  
+
   # SharePoint 文件同步
   - DOMAIN-SUFFIX,sharepoint.com
   - DOMAIN-SUFFIX,sharepointonline.com
 
   # -------------------------
-  # Microsoft 主域
+  # Microsoft 主域与统一新域
   # -------------------------
   - DOMAIN-SUFFIX,microsoft.com
   - DOMAIN-SUFFIX,microsoft.net
@@ -46,6 +50,17 @@ payload:
   - DOMAIN-SUFFIX,microsoft365.com
   - DOMAIN-SUFFIX,microsoftcloud.com
   - DOMAIN-SUFFIX,microsoftazuread-sso.com
+  - DOMAIN-SUFFIX,cloud.microsoft
+  - DOMAIN-SUFFIX,mx.microsoft
+  - DOMAIN-SUFFIX,onmicrosoft.com
+  - DOMAIN-SUFFIX,aka.ms
+  - DOMAIN-SUFFIX,msft.net
+  - DOMAIN-SUFFIX,s-microsoft.com
+
+  # -------------------------
+  # Copilot / AI
+  # -------------------------
+  - DOMAIN-SUFFIX,copilot.com
 
   # -------------------------
   # Azure
@@ -54,17 +69,30 @@ payload:
   - DOMAIN-SUFFIX,azure.cn
   - DOMAIN-SUFFIX,azure.net
   - DOMAIN-SUFFIX,azureedge.net
+  - DOMAIN-SUFFIX,azurefd.net
+  - DOMAIN-SUFFIX,azure-api.net
   - DOMAIN-SUFFIX,azurewebsites.net
   - DOMAIN-SUFFIX,azureiotcentral.com
   - DOMAIN-SUFFIX,azureiotsuite.com
   - DOMAIN-SUFFIX,azurecosmosdb.com
   - DOMAIN-SUFFIX,azurecosmosdb.net
   - DOMAIN-SUFFIX,azurecontainer.io
+  - DOMAIN-SUFFIX,azurecr.io
   - DOMAIN-SUFFIX,azurecr.cn
+  - DOMAIN-SUFFIX,azmk8s.io
   - DOMAIN-SUFFIX,azuredigitaltwins.com
   - DOMAIN-SUFFIX,azuredigitaltwins.net
   - DOMAIN-SUFFIX,azureprivatedns.cn
   - DOMAIN-SUFFIX,azuremarketplace.microsoft.com
+  - DOMAIN-SUFFIX,azure-mobile.net
+  - DOMAIN-SUFFIX,azurerms.com
+  - DOMAIN-SUFFIX,azure-dns.com
+  - DOMAIN-SUFFIX,azure-dns.net
+  - DOMAIN-SUFFIX,azure-dns.org
+  - DOMAIN-SUFFIX,azure-dns.info
+  - DOMAIN-SUFFIX,cloudapp.net
+  - DOMAIN-SUFFIX,cloudapp.azure.com
+  - DOMAIN-SUFFIX,trafficmanager.net
 
   # -------------------------
   # Office / Microsoft 365
@@ -74,6 +102,13 @@ payload:
   - DOMAIN-SUFFIX,office365.com
   - DOMAIN-SUFFIX,office365.cn
   - DOMAIN-SUFFIX,officecdn.microsoft.com
+  - DOMAIN-SUFFIX,onenote.com
+  - DOMAIN-SUFFIX,onenote.net
+  - DOMAIN-SUFFIX,sway.com
+  - DOMAIN-SUFFIX,sway-cdn.com
+  - DOMAIN-SUFFIX,yammer.com
+  - DOMAIN-SUFFIX,assets-yammer.com
+  - DOMAIN-SUFFIX,staffhub.ms
 
   # -------------------------
   # Outlook / Mail
@@ -112,6 +147,9 @@ payload:
   - DOMAIN-SUFFIX,xboxlive.com
   - DOMAIN-SUFFIX,xboxservices.com
   - DOMAIN-SUFFIX,xboxgamepass.com
+  - DOMAIN-SUFFIX,xboxab.com
+  - DOMAIN-SUFFIX,xboxstudios.com
+  - DOMAIN-SUFFIX,msgamestudios.com
   - DOMAIN-SUFFIX,minecraft.net
   - DOMAIN-SUFFIX,minecraftservices.com
   - DOMAIN-SUFFIX,mojang.com
@@ -119,16 +157,22 @@ payload:
   - DOMAIN-SUFFIX,doom.com
   - DOMAIN-SUFFIX,elderscrolls.com
   - DOMAIN-SUFFIX,forza.net
+  - DOMAIN-SUFFIX,forzamotorsport.net
+  - DOMAIN-SUFFIX,ageofempires.com
+  - DOMAIN-SUFFIX,flightsimulator.com
 
   # -------------------------
   # Visual Studio / 开发
   # -------------------------
   - DOMAIN-SUFFIX,visualstudio.com
   - DOMAIN-SUFFIX,visualstudio.net
+  - DOMAIN-SUFFIX,vscode.dev
+  - DOMAIN-SUFFIX,vsassets.io
   - DOMAIN-SUFFIX,dot.net
   - DOMAIN-SUFFIX,asp.net
   - DOMAIN-SUFFIX,aspnetcdn.com
   - DOMAIN-SUFFIX,nuget.org
+  - DOMAIN-SUFFIX,powershellgallery.com
 
   # -------------------------
   # GitHub
@@ -140,6 +184,13 @@ payload:
   - DOMAIN-SUFFIX,githubusercontent.com
   - DOMAIN-SUFFIX,github.dev
   - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,ghcr.io
+  - DOMAIN-SUFFIX,github.blog
+  - DOMAIN-SUFFIX,githubstatus.com
+  - DOMAIN-SUFFIX,github.community
+  - DOMAIN-SUFFIX,githubnext.com
+  - DOMAIN-SUFFIX,npmjs.org
+  - DOMAIN-SUFFIX,npmjs.com
 
   # -------------------------
   # Dynamics / Power Platform
@@ -165,10 +216,12 @@ payload:
   - DOMAIN-SUFFIX,virtualearth.net
 
   # -------------------------
-  # Edge
+  # Edge / CDN
   # -------------------------
   - DOMAIN-SUFFIX,msedge.net
+  - DOMAIN-SUFFIX,a-msedge.net
   - DOMAIN-SUFFIX,msecnd.net
+  - DOMAIN-SUFFIX,msecn.net
 
   # -------------------------
   # Skype / Teams
@@ -176,7 +229,9 @@ payload:
   - DOMAIN-SUFFIX,skype.com
   - DOMAIN-SUFFIX,skype.net
   - DOMAIN-SUFFIX,skypeassets.com
+  - DOMAIN-SUFFIX,skypeforbusiness.com
   - DOMAIN-SUFFIX,microsoftteams.com
+  - DOMAIN-SUFFIX,lync.com
 
   # -------------------------
   # 身份认证
@@ -190,6 +245,14 @@ payload:
   - DOMAIN-SUFFIX,msftauthimages.net
   - DOMAIN-SUFFIX,msidentity.com
   - DOMAIN-SUFFIX,msftidentity.com
+  - DOMAIN-SUFFIX,microsoftonline.com
+  - DOMAIN-SUFFIX,microsoftonline-p.com
+  - DOMAIN-SUFFIX,microsoftonline-p.net
+  - DOMAIN-SUFFIX,msappproxy.net
+  - DOMAIN-SUFFIX,login.microsoftonline.com
+  - DOMAIN-SUFFIX,login.windows.net
+  - DOMAIN-SUFFIX,account.microsoft.com
+  - DOMAIN-SUFFIX,account.live.com
 
   # -------------------------
   # Microsoft 下载
@@ -210,12 +273,3 @@ payload:
   # -------------------------
   - DOMAIN-SUFFIX,msftconnecttest.com
   - DOMAIN-SUFFIX,msftncsi.com
-
-  # -------------------------
-  # Microsoft 身份认证（补全）
-  # -------------------------
-  - DOMAIN-SUFFIX,login.microsoftonline.com
-  - DOMAIN-SUFFIX,login.windows.net
-  - DOMAIN-SUFFIX,account.microsoft.com
-  - DOMAIN-SUFFIX,account.live.com
-

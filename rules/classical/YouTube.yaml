@@ -1,28 +1,42 @@
 payload:
 
-  # YouTube 主站
+  # =========================
+  # YouTube
+  # =========================
+
+  # YouTube 主站与地区域
   - DOMAIN-SUFFIX,youtube.com
+  - DOMAIN-SUFFIX,youtube
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,yt.be
+  - DOMAIN-SUFFIX,youtube.co.jp
+  - DOMAIN-SUFFIX,youtube.co.uk
+  - DOMAIN-SUFFIX,youtube.com.hk
+  - DOMAIN-SUFFIX,youtube.com.tw
 
-  # YouTube API
+  # YouTube API 与验证接口
   - DOMAIN,youtubei.googleapis.com
   - DOMAIN,youtube.googleapis.com
   - DOMAIN,youtubeembeddedplayer.googleapis.com
+  - DOMAIN,jnn-pa.googleapis.com
 
   # 视频 CDN
   - DOMAIN-SUFFIX,googlevideo.com
+  - DOMAIN-SUFFIX,gvt2.com
 
   # 图片 CDN
   - DOMAIN-SUFFIX,ytimg.com
+  - DOMAIN,ytimg.l.google.com
   - DOMAIN,yt3.googleusercontent.com
   - DOMAIN,yt3.ggpht.com
+  - DOMAIN,yt4.ggpht.com
 
   # YouTube 专用资源
   - DOMAIN,wide-youtube.l.google.com
   - DOMAIN,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,withyoutube.com
+  - DOMAIN-SUFFIX,video.google.com
 
   # YouTube 子服务
   - DOMAIN-SUFFIX,youtubegaming.com

@@ -15,6 +15,7 @@ payload:
   - DOMAIN-SUFFIX,steam.tv
   - DOMAIN-SUFFIX,steamchina.com
   - DOMAIN-SUFFIX,steamcontent.com
+  - DOMAIN-SUFFIX,steamusercontent.com
   - DOMAIN-SUFFIX,s.team
 
   # Steam CDN / 下载
@@ -29,6 +30,10 @@ payload:
   - DOMAIN,steambroadcast.akamaized.net
   - DOMAIN,steamvideo-a.akamaihd.net
   - DOMAIN,steammobile.akamaized.net
+  - DOMAIN,steampipe.steamcontent.tnkjmec.com
+  - DOMAIN-SUFFIX,dl.steam.clngaa.com
+  - DOMAIN-SUFFIX,steampowered.com.8686c.com
+  - DOMAIN-SUFFIX,steamstatic.com.8686c.com
 
   # Steam Cloud
   - DOMAIN,steamcloudsweden.blob.core.windows.net
@@ -55,6 +60,10 @@ payload:
   - DOMAIN-SUFFIX,humblebundle.com
 
   # Valve 游戏
+  - DOMAIN-SUFFIX,dota2.com
+  - DOMAIN-SUFFIX,counter-strike.net
+  - DOMAIN-SUFFIX,teamfortress.com
+  - DOMAIN-SUFFIX,half-life.com
   - DOMAIN-SUFFIX,playartifact.com
   - DOMAIN-SUFFIX,underlords.com
 
@@ -66,21 +75,30 @@ payload:
   # EA 主域
   - DOMAIN-SUFFIX,ea.com
   - DOMAIN-SUFFIX,eastore.com
+  - DOMAIN-SUFFIX,eaplay.com
+  - DOMAIN-SUFFIX,eaaccess.com
   - DOMAIN-SUFFIX,origin.com
   - DOMAIN-SUFFIX,origin.tv
 
   # EA CDN / 静态资源
   - DOMAIN,origin-a.akamaihd.net
-  - DOMAIN,originasserts.akamaized.net
-  - DOMAIN,eaasserts-a.akamaihd.net
+  - DOMAIN,originassets.akamaized.net
+  - DOMAIN,eaassets-a.akamaihd.net
   - DOMAIN,ssl-lvlt.cdn.ea.com
 
-  # EA 游戏服务
+  # EA 游戏与工作室
+  - DOMAIN-SUFFIX,battlelog.com
+  - DOMAIN-SUFFIX,pogo.com
+  - DOMAIN-SUFFIX,respawn.com
+  - DOMAIN-SUFFIX,bioware.com
+  - DOMAIN-SUFFIX,dice.se
+  - DOMAIN-SUFFIX,popcap.com
+  - DOMAIN-SUFFIX,codemasters.com
   - DOMAIN-SUFFIX,dawngate.com
   - DOMAIN-SUFFIX,lordofultima.com
 
   # EA 实时服务
-  - DOMAIN,rtm.tnt-ea.com
+  - DOMAIN-SUFFIX,tnt-ea.com
 
   # EA 云同步
   - DOMAIN,cloudsync-prod.s3.amazonaws.com
@@ -100,17 +118,23 @@ payload:
   - DOMAIN-SUFFIX,unrealtournament.com
   - DOMAIN-SUFFIX,radgametools.com
 
-  # Fortnite
+  # Fortnite / Epic 下载
   - DOMAIN-SUFFIX,fortnite.com
   - DOMAIN,fortnite-vod.akamaized.net
   - DOMAIN,egdownload.fastly-edge.com
+  - DOMAIN,epicgames-download1.akamaized.net
 
   # Easy Anti Cheat
   - DOMAIN-SUFFIX,easy.ac
   - DOMAIN-SUFFIX,easyanticheat.net
   - DOMAIN-SUFFIX,eac-cdn.com
 
-  # Epic 游戏生态
+  # Epic 游戏与工作室生态
+  - DOMAIN-SUFFIX,rocketleague.com
+  - DOMAIN-SUFFIX,fallguys.com
+  - DOMAIN-SUFFIX,psyonix.com
+  - DOMAIN-SUFFIX,mediatonicgames.com
+  - DOMAIN-SUFFIX,harmonixmusic.com
   - DOMAIN-SUFFIX,paragon.com
   - DOMAIN-SUFFIX,playparagon.com
   - DOMAIN-SUFFIX,battlebreakers.com
@@ -118,29 +142,17 @@ payload:
   - DOMAIN-SUFFIX,shadowcomplex.com
   - DOMAIN-SUFFIX,spyjinx.com
 
-  # Epic 收购项目
+  # Epic 收购项目 / 创意生态
   - DOMAIN-SUFFIX,3lateral.com
   - DOMAIN-SUFFIX,capturingreality.com
   - DOMAIN-SUFFIX,cubicmotion.com
   - DOMAIN-SUFFIX,hyprsense.com
-
-  # Quixel
   - DOMAIN-SUFFIX,quixel.com
   - DOMAIN-SUFFIX,quixel.se
-
-  # RealityScan
   - DOMAIN-SUFFIX,realityscan.com
-
-  # ArtStation
   - DOMAIN-SUFFIX,artstation.com
-
-  # Fab
   - DOMAIN-SUFFIX,fab.com
-
-  # Twinmotion
   - DOMAIN-SUFFIX,twinmotion.com
-
-  # Sketchfab
   - DOMAIN-SUFFIX,sketchfab.com
 
   # Epic 客服

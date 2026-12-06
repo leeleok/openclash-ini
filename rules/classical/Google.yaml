@@ -1,24 +1,67 @@
 payload:
 
   # =========================
-  # Google + Gemini
+  # Google + Gemini (No YouTube)
   # =========================
 
-  # Google 主域
+  # Google 主域与顶级域
   - DOMAIN-SUFFIX,google.com
   - DOMAIN-SUFFIX,google.cn
+  - DOMAIN-SUFFIX,google.com.hk
+  - DOMAIN-SUFFIX,google.com.tw
+  - DOMAIN-SUFFIX,google.co.jp
+  - DOMAIN-SUFFIX,google.co.uk
+  - DOMAIN-SUFFIX,google.com.sg
+  - DOMAIN-SUFFIX,google.com.au
+  - DOMAIN-SUFFIX,google.de
+  - DOMAIN-SUFFIX,google.ca
+  - DOMAIN-SUFFIX,google
+  - DOMAIN-SUFFIX,goog
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,goo.gl
+  - DOMAIN-SUFFIX,abc.xyz
+  - DOMAIN-SUFFIX,withgoogle.com
+  - DOMAIN-SUFFIX,xn--flw351e
+  - DOMAIN-SUFFIX,xn--qcka1pmc
 
-  # Gemini / Google AI
+  # Gemini / Google AI / AI Studio / NotebookLM
   - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,gemini.google
+  - DOMAIN-SUFFIX,gemini.gstatic.com
   - DOMAIN-SUFFIX,bard.google.com
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,ai.google.dev
+  - DOMAIN-SUFFIX,ai.studio
+  - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com
   - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+  - DOMAIN-SUFFIX,geminiweb-pa.clients.google.com
+  - DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com
+  - DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com
+  - DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com
+  - DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com
+  - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
+  - DOMAIN-SUFFIX,aicode.googleapis.com
+  - DOMAIN-SUFFIX,aida.googleapis.com
+  - DOMAIN-SUFFIX,notebooklm.google.com
+  - DOMAIN-SUFFIX,notebooklm.google
+  - DOMAIN-SUFFIX,notebook.google.com
+  - DOMAIN-SUFFIX,notebook.google
+  - DOMAIN-SUFFIX,notebooklm.googleapis.com
+  - DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
+  - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+  - DOMAIN-SUFFIX,jules.google.com
+  - DOMAIN-SUFFIX,jules.google
+  - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,flow.google
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 
   # Google API
   - DOMAIN-SUFFIX,googleapis.com
@@ -28,11 +71,16 @@ payload:
   - DOMAIN-SUFFIX,googleads.com
   - DOMAIN-SUFFIX,googleads-cn.com
   - DOMAIN-SUFFIX,googleadapis.com
+  - DOMAIN-SUFFIX,googlesyndication.com
+  - DOMAIN-SUFFIX,googletagmanager.com
+  - DOMAIN-SUFFIX,googletagservices.com
+  - DOMAIN-SUFFIX,doubleclick.net
 
   # Google Play / 下载
   - DOMAIN-SUFFIX,dl.google.com
   - DOMAIN-SUFFIX,redirector.gvt1.com
   - DOMAIN-SUFFIX,gvt0.com
+  - DOMAIN-SUFFIX,gvt1.com
   - DOMAIN-SUFFIX,gvt3.com
   - DOMAIN-SUFFIX,gvt5.com
   - DOMAIN-SUFFIX,gvt6.com
@@ -46,13 +94,13 @@ payload:
   - DOMAIN-SUFFIX,connectivitycheck.gstatic.com
   - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 
-  # Google 静态资源
+  # Google 静态与用户资源
   - DOMAIN-SUFFIX,gstatic.com
   - DOMAIN-SUFFIX,gstatic.cn
-
-  # Google 图片 / 用户资源
+  - DOMAIN-SUFFIX,googleusercontent.com
   - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,ggpht.cn
+  - DOMAIN-SUFFIX,googlezip.net
 
   # Google Fonts
   - DOMAIN-SUFFIX,fonts.googleapis.com
@@ -78,31 +126,57 @@ payload:
 
   # Firebase
   - DOMAIN-SUFFIX,firebase.google.com
+  - DOMAIN-SUFFIX,firebase.com
   - DOMAIN-SUFFIX,firebaseapp.com
   - DOMAIN-SUFFIX,firebaseio.com
+  - DOMAIN-SUFFIX,web.app
 
-  # Google Cloud
+  # Google Cloud / Apps
   - DOMAIN-SUFFIX,gcr.io
+  - DOMAIN-SUFFIX,pkg.dev
+  - DOMAIN-SUFFIX,run.app
+  - DOMAIN-SUFFIX,appspot.com
   - DOMAIN-SUFFIX,storage.googleapis.com
   - DOMAIN-SUFFIX,cloudfunctions.net
 
-  # Google Developer / Colab
+  # Google Developer / Colab / Open Source
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
+  - DOMAIN-SUFFIX,googlesource.com
+  - DOMAIN-SUFFIX,tensorflow.org
+  - DOMAIN-SUFFIX,kaggle.com
+  - DOMAIN-SUFFIX,golang.org
+  - DOMAIN-SUFFIX,go.dev
+  - DOMAIN-SUFFIX,flutter.dev
+  - DOMAIN-SUFFIX,dart.dev
+  - DOMAIN-SUFFIX,angular.dev
+  - DOMAIN-SUFFIX,bazel.build
+  - DOMAIN-SUFFIX,ampproject.org
 
   # DeepMind
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
 
-  # Chrome / Android
+  # Chrome / Android / WearOS
   - DOMAIN-SUFFIX,chrome.com
+  - DOMAIN-SUFFIX,chromebook.com
+  - DOMAIN-SUFFIX,chromecast.com
+  - DOMAIN-SUFFIX,chromeos.dev
+  - DOMAIN-SUFFIX,chromestatus.com
   - DOMAIN-SUFFIX,chromium.org
   - DOMAIN-SUFFIX,android.com
+  - DOMAIN-SUFFIX,androidtv.com
   - DOMAIN-SUFFIX,android.googlesource.com
+  - DOMAIN-SUFFIX,wearos.com
 
-  # Workspace
+  # Workspace / Drive / Blogger
   - DOMAIN-SUFFIX,gmail.com
   - DOMAIN-SUFFIX,googlemail.com
+  - DOMAIN-SUFFIX,googledrive.com
+  - DOMAIN-SUFFIX,gsuite.com
+  - DOMAIN-SUFFIX,googleblog.com
+  - DOMAIN-SUFFIX,blogger.com
+  - DOMAIN-SUFFIX,blogspot.com
 
   # Google Misc
   - DOMAIN-SUFFIX,1e100.net

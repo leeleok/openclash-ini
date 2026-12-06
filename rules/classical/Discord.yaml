@@ -1,5 +1,9 @@
 payload:
 
+  # =========================
+  # Discord
+  # =========================
+
   # Discord 主域
   - DOMAIN-SUFFIX,discord.com
   - DOMAIN-SUFFIX,discord.co
@@ -13,9 +17,10 @@ payload:
   - DOMAIN-SUFFIX,discordcdn.com
   - DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 
-  # Discord 短链
+  # Discord 短链与跳转
   - DOMAIN-SUFFIX,dis.gd
   - DOMAIN-SUFFIX,discord.new
+  - DOMAIN-SUFFIX,discordapp.page.link
 
   # Discord 活动
   - DOMAIN-SUFFIX,discord-activities.com
@@ -38,7 +43,6 @@ payload:
   # Nitro
   - DOMAIN-SUFFIX,discord.gift
   - DOMAIN-SUFFIX,discord.gifts
-
 
   # Discord 工具
   - DOMAIN-SUFFIX,discord.tools

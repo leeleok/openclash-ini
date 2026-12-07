@@ -1,47 +1,63 @@
 payload:
 
-  # OpenAI 主域
+  # =========================
+  # OpenAI / ChatGPT / Sora
+  # =========================
+
+  # OpenAI 主域与关联域
   - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,openai.org
   - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chatgpt.site
   - DOMAIN-SUFFIX,chat.com
+  - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,sora.com
+  - DOMAIN-SUFFIX,crixet.com
   - DOMAIN-KEYWORD,openai
 
-  # OpenAI 静态资源
+  # OpenAI 静态资源与灰度网关
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,oaiusercontent.com
 
-  # OpenAI CDN / Storage
+  # OpenAI CDN / Storage / 异步推送
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-  - DOMAIN-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-  - DOMAIN-SUFFIX,openaicom.imgix.net
-  - DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
-  - DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
+  - DOMAIN,chat.openai.com.cdn.cloudflare.net
+  - DOMAIN,openaiapi-site.azureedge.net
+  - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - DOMAIN,openaicom.imgix.net
+  - DOMAIN,openaicomproductionae4b.blob.core.windows.net
+  - DOMAIN,openaiassets.blob.core.windows.net
+  - DOMAIN,production-openaicom-storage.azureedge.net
+  # 仅 Mihomo (Clash.Meta) 内核支持，旧版 Clash 内核请注释或删除下一行
+  - DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 
-  # ChatGPT 语音 / 视频
+  # ChatGPT 高级语音 / 视频 (WebRTC / LiveKit)
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
   - DOMAIN-SUFFIX,host.livekit.cloud
   - DOMAIN-SUFFIX,turn.livekit.cloud
 
-  # Sora
-  - DOMAIN-SUFFIX,sora.com
+  # OpenAI 专属日志与调研
+  - DOMAIN,o33249.ingest.sentry.io
+  - DOMAIN,o33249.ingest.us.sentry.io
+  - DOMAIN,openai.qualtrics.com
 
-  # OpenAI 日志
-  - DOMAIN-SUFFIX,sentry.io
-  - DOMAIN-SUFFIX,o33249.ingest.sentry.io
-  - DOMAIN-SUFFIX,browser-intake-datadoghq.com
-
-  # OpenAI 新服务
-  - DOMAIN-SUFFIX,crixet.com
-
-  # 登录 / 验证 / 支付依赖
-  - DOMAIN-SUFFIX,auth0.com
-  - DOMAIN-SUFFIX,challenges.cloudflare.com
+  # 登录 / 人机验证 / 支付 / 遥测（通用第三方依赖）
+  - DOMAIN,openai-api.arkoselabs.com
   - DOMAIN-SUFFIX,client-api.arkoselabs.com
+  - DOMAIN-SUFFIX,challenges.cloudflare.com
+  - DOMAIN,static.cloudflareinsights.com
+  - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN-SUFFIX,auth0.com
+  - DOMAIN-SUFFIX,identrust.com
+  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,api.statsig.com
   - DOMAIN-SUFFIX,events.statsigapi.net
   - DOMAIN-SUFFIX,featuregates.org
-  - DOMAIN-SUFFIX,identrust.com
   - DOMAIN-SUFFIX,intercom.io
   - DOMAIN-SUFFIX,intercomcdn.com
-  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,algolia.net
+  - DOMAIN-SUFFIX,launchdarkly.com
+  - DOMAIN-SUFFIX,observeit.net
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,sentry.io

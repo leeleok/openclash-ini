@@ -16,4 +16,4 @@ payload:
   - DOMAIN-SUFFIX,fintopia.tech
   - DOMAIN-SUFFIX,manmanbuy.com
   - DOMAIN-SUFFIX,leelen.com
-  - IP-CIDR,23.238.28.246/32,no-resolve
+#  - IP-CIDR,23.238.28.246/32,no-resolve

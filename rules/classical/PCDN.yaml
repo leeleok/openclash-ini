@@ -1,5 +1,6 @@
 payload:
   # Common PCDN
+  - DST-PORT,8082
   - DOMAIN-SUFFIX,bsccdn.net
   - DOMAIN-SUFFIX,bsclink.cn
   - DOMAIN-SUFFIX,bsgslb.cn

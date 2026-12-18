@@ -81,3 +81,6 @@ payload:
   - DOMAIN-SUFFIX,pandora.xiaomi.com
   - DOMAIN-SUFFIX,p2p.mi.com
   - DOMAIN-SUFFIX,data.mistat.xiaomi.com
+
+  # FarmVille2
+  - DOMAIN-SUFFIX,zynga.com

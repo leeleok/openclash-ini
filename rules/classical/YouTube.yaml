@@ -56,3 +56,7 @@ payload:
   # - DOMAIN-SUFFIX,speedtest.net
   # - DOMAIN-SUFFIX,speedtestcustom.com
   # - DOMAIN-KEYWORD,speedtest
+
+  # EMBY
+  - DOMAIN,feimu.tv
+  - DOMAIN,cf.imetyou.top

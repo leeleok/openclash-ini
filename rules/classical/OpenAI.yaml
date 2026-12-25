@@ -61,3 +61,8 @@ payload:
   - DOMAIN-SUFFIX,observeit.net
   - DOMAIN-SUFFIX,segment.io
   - DOMAIN-SUFFIX,sentry.io
+
+  # 自定义代理域名
+  - DOMAIN-SUFFIX,vultr.com
+  - DOMAIN-SUFFIX,nnr.moe
+  - DOMAIN-SUFFIX,maj-soul.com

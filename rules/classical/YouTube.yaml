@@ -60,3 +60,27 @@ payload:
   # EMBY
   - DOMAIN,feimu.tv
   - DOMAIN,cf.imetyou.top
+
+  # =========================
+  # PikPak
+  # =========================
+
+  # PikPak 主域与备用域
+  - DOMAIN-KEYWORD,mypikpak
+  - DOMAIN-SUFFIX,mypikpak.com
+  - DOMAIN-SUFFIX,mypikpak.net
+  - DOMAIN-SUFFIX,pikpak.me
+  - DOMAIN-SUFFIX,pikpak.io
+  - DOMAIN-SUFFIX,pikpakdrive.com
+  - DOMAIN-SUFFIX,pickpackapp.com
+
+  # PikPak 客户端底层组件（迅雷/三代接口）
+  - DOMAIN-SUFFIX,dlandroid.rcv.sandai.net
+  - DOMAIN-SUFFIX,hub5idx.v6.shub.sandai.net
+  - DOMAIN-SUFFIX,hub5pn.wap.sandai.net
+  - DOMAIN-SUFFIX,hub5pnc.sandai.net
+  - DOMAIN-SUFFIX,hub5pr.v6.phub.sandai.net
+  - DOMAIN-SUFFIX,hubciddata.sandai.net
+
+  # PikPak 遥测与日志（按需保留）
+  - DOMAIN,o4504926511693824.ingest.sentry.io

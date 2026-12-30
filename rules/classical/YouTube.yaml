@@ -84,3 +84,44 @@ payload:
 
   # PikPak 遥测与日志（按需保留）
   - DOMAIN,o4504926511693824.ingest.sentry.io
+
+  # =========================
+  # Broadcom & VMware
+  # =========================
+
+  # Broadcom 主域
+  - DOMAIN-SUFFIX,broadcom.com
+  - DOMAIN-SUFFIX,broadcom.cn
+
+  # Broadcom / VMware 登录、门户与知识库（按需可单独分流）
+  - DOMAIN,access.broadcom.com
+  - DOMAIN,support.broadcom.com
+  - DOMAIN,knowledge.broadcom.com
+  - DOMAIN,community.broadcom.com
+
+  # Broadcom / VMware 软件与补丁仓库（大流量下载）
+  - DOMAIN,dl.broadcom.com
+  - DOMAIN,packages.broadcom.com
+
+  # VMware 主域
+  - DOMAIN-SUFFIX,vmware.com
+  - DOMAIN-SUFFIX,vmware.cn
+
+  # VMware 常用子域与历史更新源
+  - DOMAIN,core.vmware.com
+  - DOMAIN,tanzu.vmware.com
+  - DOMAIN,softwareupdate.vmware.com
+  - DOMAIN,hostupdate.vmware.com
+  - DOMAIN,depot.vmware.com
+  - DOMAIN,vapp-updates.vmware.com
+
+  # Broadcom / VMware 旗下生态与收购品牌
+  - DOMAIN-SUFFIX,avinetworks.com
+  - DOMAIN-SUFFIX,carbonblack.com
+  - DOMAIN-SUFFIX,carbonblack.io
+  - DOMAIN-SUFFIX,symantec.com
+  - DOMAIN-SUFFIX,ca.com
+  - DOMAIN-SUFFIX,brocade.com
+  - DOMAIN-SUFFIX,spring.io
+  - DOMAIN-SUFFIX,pivotal.io
+  - DOMAIN-SUFFIX,bitnami.com

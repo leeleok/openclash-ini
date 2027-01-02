@@ -58,8 +58,8 @@ payload:
   # - DOMAIN-KEYWORD,speedtest
 
   # EMBY
-  - DOMAIN,feimu.tv
-  - DOMAIN,imetyou.top
+  - DOMAIN-SUFFIX,feimu.tv
+  - DOMAIN-SUFFIX,imetyou.top
 
   # =========================
   # PikPak
